@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqsho Technologies | Oil & Gas Engineering</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">AQSHO<span>TECH</span></div>
+        
+        <ul class="nav-links desktop-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Capabilities</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact" class="btn-quote">Get Quote</a></li>
+        </ul>
+
+        <input type="checkbox" id="menu-toggle" class="hidden-checkbox">
+        
+        <label for="menu-toggle" class="menu-icon-wrapper">
+            <span class="hamburger">☰</span>
+        </label>
+
+        <div class="mobile-sidebar">
+            <label for="menu-toggle" class="close-icon">✕</label>
+            <div class="sidebar-links">
+                <a href="#home">Home</a>
+                <a href="#services">Capabilities</a>
+                <a href="#about">About</a>
+                <a href="#contact" class="btn-sidebar-quote">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>AQSHO <br><span class="outline-text">Technologies</span></h1>
+            <p>Certified Oil & Gas infrastructure, Pipeline construction, and Pressure Vessel engineering based in Nigeria.</p>
+            <div class="hero-btns">
+                <a href="#services" class="btn-main">View Expertise</a>
+                <a href="tel:08033322109" class="btn-emergency">Emergency Support</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="services">
+        <div class="section-header">
+            <span>Our Expertise</span>
+            <h2>Core Capabilities</h2>
+        </div>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Oil & Gas Pipeline</h3>
+                <p>High-pressure pipeline construction and precision maintenance for energy sectors.</p>
+            </div>
+            <div class="service-card">
+                <h3>Pressure Vessels</h3>
+                <p>ASME standard fabrication of industrial boilers and storage tanks.</p>
+            </div>
+            <div class="service-card">
+                <h3>Warehouse Fab</h3>
+                <p>Structural steel engineering for large scale industrial complexes and warehouses.</p>
+            </div>
+            <div class="service-card">
+                <h3>Fire Engineering</h3>
+                <p>Complete fire and safety engineering, design, and equipment supply.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-text">
+                <div class="section-header">
+                    <span>Engineering Excellence</span>
+                    <h2>Built for <br>Reliability</h2>
+                </div>
+                <p>Aqsho Technologies specializes in the construction of oil and gas pipeline infrastructure. Our team delivers structural integrity that meets international safety codes across Nigeria.</p>
+                <ul class="about-list">
+                    <li>✓ Certified Pressure Vessel Fabrication</li>
+                    <li>✓ 24/7 Boiler Maintenance Services</li>
+                    <li>✓ Strategic Fire & Safety Engineering</li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <div class="image-frame">
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80" alt="Industrial Engineering Gear">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="contact">
+        <div class="contact-box">
+            <div class="contact-info">
+                <div class="section-header">
+                    <span>Contact</span>
+                    <h2>Get In Touch</h2>
+                </div>
+                <div class="info-item">
+                    <strong>Address</strong>
+                    <p>10, Jegede Oloro street, Iyana Ilogbo, Ogun State.</p>
+                </div>
+                <div class="info-item">
+                    <strong>Direct Lines</strong>
+                    <p>08033322109 | 08135008336</p>
+                </div>
+                <div class="info-item">
+                    <strong>Email</strong>
+                    <p>jacksongbenga@gmail.com</p>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <select required>
+                        <option value="" disabled selected>Select Service</option>
+                        <option>Pipeline Construction</option>
+                        <option>Pressure Vessels</option>
+                        <option>Warehouse Fabrication</option>
+                        <option>Bore-hole Services</option>
+                    </select>
+                    <textarea rows="5" placeholder="Project Description"></textarea>
+                    <button type="submit" class="btn-submit">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
